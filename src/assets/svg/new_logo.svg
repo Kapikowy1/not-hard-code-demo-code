@@ -1,0 +1,59 @@
+<svg
+        width="auto"
+        height="60"
+        viewBox="0 0 250 44"
+        xmlns="http://www.w3.org/2000/svg"
+>
+    <!-- Tło: zielony prostokąt na samym dole -->
+    <rect
+            x="0"
+            y="0"
+            width="250"
+            height="44"
+            rx="5"
+            ry="5"
+            fill="#3f8185"
+            stroke="white"
+            stroke-width="5"
+    />
+
+    <!-- Kwadrat z wykrzyknikiem -->
+    <rect
+            x="2"
+            y="2"
+            width="40"
+            height="40"
+            rx="2"
+            ry="2"
+            fill="white"
+    />
+
+    <!-- Wykrzyknik -->
+    <text
+            x="21"
+            y="24"
+            font-family="Roboto, sans-serif"
+            font-size="28"
+            font-weight="700"
+            fill="#3f8185"
+            text-anchor="middle"
+            dominant-baseline="middle"
+    >
+        !
+    </text>
+
+    <!-- Tekst obok -->
+    <text
+            x="55"
+            y="24"
+            font-family="Roboto, sans-serif"
+            font-size="24"
+            font-weight="700"
+            fill="white"
+            letter-spacing="1"
+            text-transform="uppercase"
+            dominant-baseline="middle"
+    >
+        &lt;HARDCODE/&gt;
+    </text>
+</svg>
