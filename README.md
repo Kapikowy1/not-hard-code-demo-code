@@ -1,25 +1,42 @@
-# React + TypeScript + Vite – Notes
+# not-hard-code – Source Code
 
-**Vite + React** – minimal setup for a fast start with HMR.
+This repository contains the **source code** of the *not-hard-code* demo project – a simple frontend concept for an online programming courses platform.
 
-**React plugin:**
-- `@vitejs/plugin-react` → Babel (standard Fast Refresh)
-- `@vitejs/plugin-react-swc` → SWC (faster builds)
+The application was built with **React, TypeScript and Vite** and focuses on presenting a clean and responsive UI.
 
-**React Compiler** – enabled; may slow down dev and build.
+This project is a **demo version**, so it includes **frontend only**. There is no backend or database.
 
-**ESLint + TS** – recommended for production: type-checked and stylistic rules (`recommendedTypeChecked`, `strictTypeChecked`)
+## Tech Stack
 
-**Optional React plugins** – `react-x` and `react-dom` for extra lint rules
+- React
+- TypeScript
+- Vite
+- Responsive UI (RWD)
 
-## How to manage the project
+## Getting Started
 
-1. Go to the project directory and run:
-   ```bash
-   npm install
-2. Make sure your Node version (via nvm) is at least v22.
+To run the project locally:
 
-3. Start the development server:
-    ```bash
-   npm run dev
-4. Now you can see the project on localhost:5173
+1. Clone the repository and go to the project directory.
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Make sure your **Node.js version (via nvm)** is at least **v22**.
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the application in your browser:
+
+```
+http://localhost:5173
+```
+
+The project uses **Vite with HMR (Hot Module Replacement)**, so changes in the code will update automatically in the browser.
